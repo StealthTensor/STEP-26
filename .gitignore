@@ -3,3 +3,8 @@ bin/
 **/bin/**
 *.7z
 .idea/
+
+# OS metadata
+.directory
+.DS_Store
+Thumbs.db
